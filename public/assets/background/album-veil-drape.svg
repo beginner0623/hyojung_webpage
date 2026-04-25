@@ -1,0 +1,22 @@
+<svg width="1600" height="760" viewBox="0 0 1600 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="veil-a" x1="800" y1="0" x2="800" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDFB" stop-opacity="0.96"/>
+      <stop offset="0.45" stop-color="#FFF8F4" stop-opacity="0.66"/>
+      <stop offset="1" stop-color="#F6EDE6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="veil-b" x1="140" y1="60" x2="1450" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="0.5" stop-color="#FFF6F0" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#F4E7DF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soften" x="-40" y="-40" width="1680" height="620" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <g filter="url(#soften)">
+    <path d="M0 0H1600V118C1458 178 1266 214 1040 214C828 214 620 184 410 156C264 136 126 112 0 118V0Z" fill="url(#veil-a)"/>
+    <path d="M0 34C154 66 264 138 416 162C596 190 724 104 890 86C1070 66 1196 154 1350 164C1442 170 1528 148 1600 122V286C1436 340 1300 362 1158 362C972 362 804 324 646 300C464 272 236 270 0 340V34Z" fill="url(#veil-b)"/>
+    <path d="M32 18C176 42 266 112 364 122C478 132 584 64 700 58C874 50 1012 140 1168 154C1296 166 1430 132 1566 90" stroke="#FFFDFB" stroke-opacity="0.5" stroke-width="20" stroke-linecap="round"/>
+  </g>
+</svg>

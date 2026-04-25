@@ -1,0 +1,18 @@
+<svg width="1000" height="520" viewBox="0 0 1000 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g opacity="0.7">
+    <path d="M-12 144C92 80 218 46 356 56C490 66 612 116 734 172C826 214 912 230 1000 220V0H0L-12 144Z" fill="url(#veilA)"/>
+    <path d="M1000 372C900 404 798 382 694 332C608 290 524 242 430 218C302 184 172 194 32 260L0 520H1000V372Z" fill="url(#veilB)"/>
+    <path d="M112 56C248 28 358 52 470 104C566 148 652 204 776 220" stroke="#FFFDF8" stroke-width="3.2" stroke-linecap="round" opacity="0.48"/>
+    <path d="M198 250C312 224 406 244 508 290C594 328 676 358 776 358" stroke="#F7ECE5" stroke-width="2.4" stroke-linecap="round" opacity="0.42"/>
+  </g>
+  <defs>
+    <linearGradient id="veilA" x1="484" y1="0" x2="484" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF9" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#FFFDF9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="veilB" x1="500" y1="218" x2="500" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9EEE8" stop-opacity="0.52"/>
+      <stop offset="1" stop-color="#F9EEE8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>

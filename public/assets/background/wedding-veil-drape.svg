@@ -1,0 +1,17 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g opacity="0.76">
+    <path d="M-40 192C110 88 286 42 484 64C676 86 844 170 1014 230C1082 254 1144 266 1200 264V0H0L-40 192Z" fill="url(#veilTop)"/>
+    <path d="M1200 480C1060 530 926 508 790 444C676 392 570 326 444 292C290 250 140 266 -20 350L0 700H1200V480Z" fill="url(#veilBottom)"/>
+    <path d="M128 88C286 44 442 60 592 126C712 178 820 246 980 270" stroke="#FFFDF9" stroke-width="2.8" stroke-linecap="round" opacity="0.34"/>
+  </g>
+  <defs>
+    <linearGradient id="veilTop" x1="580" y1="0" x2="580" y2="264" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF9" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#FFFDF9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="veilBottom" x1="600" y1="292" x2="600" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBF1EB" stop-opacity="0.52"/>
+      <stop offset="1" stop-color="#FBF1EB" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>
